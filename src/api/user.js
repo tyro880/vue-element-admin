@@ -22,3 +22,11 @@ export function logout() {
     method: 'post'
   })
 }
+
+export function fetchUserList(params) {
+  return request({
+    url: '/vue-element-admin/user/list',
+    method: 'get',
+    params
+  })
+}
